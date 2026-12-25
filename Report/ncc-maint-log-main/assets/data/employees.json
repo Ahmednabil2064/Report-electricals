@@ -1,0 +1,226 @@
+[
+  {
+    "codeNo": "1157",
+    "sapNo": "11089",
+    "name": "Moad Adnan",
+    "jobTitle": "Specialist - Area In-charge",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "741",
+    "sapNo": "10766",
+    "name": "Essam Ahmed",
+    "jobTitle": "Specialist",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "1290",
+    "sapNo": "15603",
+    "name": "Ahmed Nabil",
+    "jobTitle": "Engineer",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "681",
+    "sapNo": "10722",
+    "name": "Salah Muhammad",
+    "jobTitle": "Technician",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "409",
+    "sapNo": "10527",
+    "name": "Hamza Abdul Wase",
+    "jobTitle": "Technician",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "827",
+    "sapNo": "10830",
+    "name": "Talal Saeed",
+    "jobTitle": "Technician",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "767",
+    "sapNo": "10781",
+    "name": "Zaid Abdul Baqi",
+    "jobTitle": "Technician",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "647",
+    "sapNo": "10701",
+    "name": "Saleem Fadel",
+    "jobTitle": "Technician",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "1173",
+    "sapNo": "11105",
+    "name": "Othman Saif",
+    "jobTitle": "Technician",
+    "area": "A1 (Crushers)"
+  },
+  {
+    "codeNo": "1104",
+    "sapNo": "11040",
+    "name": "Fares Abdul-Jabbar",
+    "jobTitle": "Specialist - Area In-charge",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "1159",
+    "sapNo": "11091",
+    "name": "Hani Darwish",
+    "jobTitle": "Specialist",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "1192",
+    "sapNo": "11121",
+    "name": "Osama Mohsen",
+    "jobTitle": "Specialist",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "423",
+    "sapNo": "10538",
+    "name": "Ahmed Abduh",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "1357",
+    "sapNo": "7012",
+    "name": "Moad Sultan",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "683",
+    "sapNo": "10723",
+    "name": "Abduh Ali",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "686",
+    "sapNo": "10725",
+    "name": "Muhammad Hashim",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "316",
+    "sapNo": "10476",
+    "name": "Majid Abduh Ahmed",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "716",
+    "sapNo": "10748",
+    "name": "Fawaz Ahmed",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "670",
+    "sapNo": "10714",
+    "name": "Shabi Ahmed",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "929",
+    "sapNo": "10901",
+    "name": "Husni Abdul Majeed",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "1265",
+    "sapNo": "15579",
+    "name": "Jamil Monsoor Ahmed",
+    "jobTitle": "Technician",
+    "area": "A2 (Raw Mill)"
+  },
+  {
+    "codeNo": "684",
+    "sapNo": "10724",
+    "name": "Arfat Muhammad",
+    "jobTitle": "Technician",
+    "area": "Shift B"
+  },
+  {
+    "codeNo": "325",
+    "sapNo": "10479",
+    "name": "Bazil Ahmed",
+    "jobTitle": "Technician",
+    "area": "Shift B"
+  },
+  {
+    "codeNo": "1160",
+    "sapNo": "11092",
+    "name": "Abdu Al-Mageed",
+    "jobTitle": "Specialist",
+    "area": "Shift B"
+  },
+  {
+    "codeNo": "1169",
+    "sapNo": "11101",
+    "name": "Muhammad Khaled",
+    "jobTitle": "Technician",
+    "area": "Shift A"
+  },
+  {
+    "codeNo": "636",
+    "sapNo": "10692",
+    "name": "Rushdi Yousaf",
+    "jobTitle": "Technician",
+    "area": "Shift A"
+  },
+  {
+    "codeNo": "1158",
+    "sapNo": "11090",
+    "name": "Awsan Hussein",
+    "jobTitle": "Specialist",
+    "area": "Shift C"
+  },
+  {
+    "codeNo": "755",
+    "sapNo": "10771",
+    "name": "Faris Abdullah",
+    "jobTitle": "Technician",
+    "area": "Shift C"
+  },
+  {
+    "codeNo": "639",
+    "sapNo": "10695",
+    "name": "Motee Ali",
+    "jobTitle": "Technician",
+    "area": "Shift C"
+  },
+  {
+    "codeNo": "801",
+    "sapNo": "10808",
+    "name": "Waseem Hamed",
+    "jobTitle": "Specialist",
+    "area": "General / R"
+  },
+  {
+    "codeNo": "635",
+    "sapNo": "10691",
+    "name": "Shamsan Mothana",
+    "jobTitle": "Technician",
+    "area": "General / R"
+  },
+  {
+    "codeNo": "638",
+    "sapNo": "10694",
+    "name": "Esmael Haza",
+    "jobTitle": "Technician",
+    "area": "General / R"
+  }
+]

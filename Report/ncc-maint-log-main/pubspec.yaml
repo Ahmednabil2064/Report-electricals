@@ -1,0 +1,50 @@
+name: cement_maintenance_app
+description: "REPORT - Electrical Maintenance Reporting System"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.8
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  intl: ^0.20.3
+  pdf: ^3.14.0
+  share_plus: ^13.3.1
+  file_picker: ^13.6.3
+  archive: ^4.8.0
+  xml: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/ncc_logo.png
+    - assets/images/report_logo.png
+    - assets/data/equipment.json
+    - assets/data/employees.json
+    - assets/fonts/Cairo-Regular.ttf
+    - assets/fonts/Cairo-SemiBold.ttf
+    - assets/fonts/Cairo-Bold.ttf
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
