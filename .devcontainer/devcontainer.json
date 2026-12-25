@@ -2,3 +2,8 @@
   "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {}
 }
+unzip REPORT_GitHub_Completed_v2 (1).zip
+rm REPORT_GitHub_Completed_v2 (1).zip
+git add 
+git commit -m "Add project folders"
+git push
